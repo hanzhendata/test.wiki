@@ -1,1 +1,1 @@
-Welcome to the test wiki!
+[使用说明](Readme)
